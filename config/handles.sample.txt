@@ -1,0 +1,4 @@
+# One page slug per line. Lines starting with # are ignored.
+# Each slug needs matching saved HTML at live/<slug>.html
+intro-to-widgets
+advanced-widgets

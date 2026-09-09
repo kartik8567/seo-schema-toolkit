@@ -1,0 +1,30 @@
+{
+  "_comment": "Copy to config/catalog.json and edit. Keys under \"pages\" are page slugs, matching live/<slug>.html",
+  "siteUrl": "https://example.com/courses",
+  "assetBase": "https://cdn.example.com/img/",
+  "currency": "INR",
+  "organization": {
+    "type": "EducationalOrganization",
+    "name": "Example Academy",
+    "url": "https://example.com"
+  },
+  "pages": {
+    "intro-to-widgets": {
+      "name": "Introduction to Widgets",
+      "description": "A four-week live course covering widget fundamentals, assembly and quality control, with a reviewed portfolio project.",
+      "price": 9999,
+      "duration": "P4W",
+      "mode": "online",
+      "image": "intro-widgets-cover.png",
+      "rating": { "value": 4.8, "count": 126 }
+    },
+    "advanced-widgets": {
+      "name": "Advanced Widget Engineering",
+      "description": "An eight-week live course on widget systems design, tolerance analysis and production scale-up.",
+      "price": 19999,
+      "duration": "P8W",
+      "mode": "online",
+      "image": "advanced-widgets-cover.png"
+    }
+  }
+}

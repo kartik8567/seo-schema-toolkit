@@ -1,0 +1,17 @@
+{
+  "name": "seo-schema-toolkit",
+  "version": "1.0.0",
+  "description": "Audit and generate schema.org structured data for static landing pages",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "audit": "node bin/audit.mjs",
+    "headings": "node bin/check-headings.mjs",
+    "scan:faqs": "node bin/scan-faqs.mjs",
+    "extract:faqs": "node bin/extract-faqs.mjs",
+    "extract:schema": "node bin/extract-schema.mjs",
+    "gen:schema": "node bin/gen-schema.mjs"
+  },
+  "license": "MIT"
+}

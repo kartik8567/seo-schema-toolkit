@@ -1,0 +1,11 @@
+# Fetched page HTML — your own site's pages, not for the repo
+live/*.html
+
+# Generated reports and snippets
+out/
+
+# Your real configuration (the *.sample.* files are the tracked templates)
+config/catalog.json
+config/handles.txt
+
+node_modules/
